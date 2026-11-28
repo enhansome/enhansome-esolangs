@@ -102,7 +102,7 @@
             "open_issues": 10,
             "owner": "fetlang",
             "repo": "fetlang",
-            "stars": 1505,
+            "stars": 1504,
             "topics": [
               "compiler",
               "esolang",
@@ -248,8 +248,8 @@
             "id": 332136876,
             "language": "Text",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-14T19:44:17Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T19:52:55Z",
+            "open_issues": 3,
             "owner": "tomhea",
             "repo": "flipjump",
             "stars": 143,
@@ -773,10 +773,10 @@
             "language": "Dockerfile",
             "license": "Apache-2.0",
             "last_commit": "2024-08-07T03:19:12Z",
-            "open_issues": 4731,
+            "open_issues": 4734,
             "owner": "kelseyhightower",
             "repo": "nocode",
-            "stars": 66225,
+            "stars": 66238,
             "topics": []
           },
           "first_seen": "2026-08-28T23:05:39.813Z"
@@ -797,7 +797,7 @@
             "open_issues": 550,
             "owner": "EnterpriseQualityCoding",
             "repo": "FizzBuzzEnterpriseEdition",
-            "stars": 23950,
+            "stars": 23949,
             "topics": []
           },
           "first_seen": "2026-08-28T23:05:39.813Z"
@@ -902,7 +902,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:08:51.453Z",
+    "last_updated": "2026-11-28T21:06:02.573Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome Esoteric languages and resources",
